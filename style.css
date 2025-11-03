@@ -1,0 +1,162 @@
+/*
+ * 🎨 General & Reset Styles
+ * Sets up the basic look and feel for the entire page.
+ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6); /* Light gradient background */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box; /* Includes padding and border in the element's total width and height */
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+/*
+ * 📝 Form Styling
+ */
+#weather-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#input-location {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#input-location:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/*
+ * 🖼️ Weather Info Display
+ */
+#weather-info {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 25px;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+#city-name {
+    margin: 0 0 10px 0;
+    font-size: 2.2em;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+#temperature {
+    font-size: 3.5em;
+    margin: 10px 0;
+    font-weight: 300;
+    color: #e74c3c; /* A distinct color for temperature */
+}
+
+#description {
+    font-size: 1.2em;
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #7f8c8d;
+}
+
+#weather-icon {
+    width: 120px;
+    height: 120px;
+    margin: 10px auto;
+    display: block;
+}
+
+#humidity {
+    font-size: 1.1em;
+    margin-top: 15px;
+    color: #3498db;
+    font-weight: 500;
+}
+
+/*
+ * ⏳ Loading Component and Utility Class
+ */
+.hidden {
+    display: none !important;
+}
+
+#loading {
+    color: #007bff;
+    font-style: italic;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+/*
+ * 🔑 Keyframe Animations
+ */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/*
+ * 📱 Media Queries for Responsiveness
+ */
+@media (max-width: 600px) {
+    #weather-form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    #temperature {
+        font-size: 3em;
+    }
+}

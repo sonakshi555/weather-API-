@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="weather-form">
+            <input  id="input-location"  type="text" required placeholder="Enter a city name">
+            <button type="submit">Get weather</button>
+        </form>
+
+        <div class="hidden" id="loading"><p>loading data...</p></div>
+
+        <div id="weather-info" class="hidden">
+            <h2 id="city-name"></h2>
+            <p id="temperature"></p>
+            <p id="description"></p>
+            <img id="weather-icon"   src="" alt="weather-icon">
+            <p id="humidity"></p>
+        </div>
+    </div>
+
+
+    <script defer src="script.js"></script>
+</body>
+</html>
